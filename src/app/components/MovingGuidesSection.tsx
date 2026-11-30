@@ -229,13 +229,13 @@ export default function MovingGuidesSection() {
         {/* Hub CTA */}
         <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4 text-center">
           <Link
-            href="/blogs/car-transport-from-kolkata-cost-carrier-guide"
+            href="/blogs/train-parcel-vs-packers-and-movers-bike-shifting-kolkata"
             className="inline-flex items-center justify-center gap-2 bg-white hover:bg-red-50 text-[#082F52] border-2 border-[#E53935]/40 hover:border-[#E53935] font-semibold text-sm px-5 py-3.5 rounded-xl shadow-xs transition-all"
           >
             <span className="text-xs font-bold uppercase tracking-wider bg-[#E53935] text-white px-2 py-0.5 rounded">
-              New · #3
+              New · #4
             </span>
-            <span>2026 Car Transport from Kolkata Cost &amp; Carrier Guide →</span>
+            <span>Train Bike Parcel (Howrah/Sealdah) vs Packers &amp; Movers →</span>
           </Link>
           <Link
             href="/blogs"

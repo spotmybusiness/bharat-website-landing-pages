@@ -1092,6 +1092,11 @@ export const BLOG_POSTS: BlogPost[] = [
         description: 'Check how bundling your motorcycle with a 1BHK or 2BHK household move saves ₹1,500–₹2,500.',
       },
       {
+        label: 'Howrah/Sealdah Train Bike Parcel vs. Packers & Movers (2026 Comparison)',
+        href: '/blogs/train-parcel-vs-packers-and-movers-bike-shifting-kolkata',
+        description: 'Compare real Indian Railways station spend (packing, coolie, fuel draining) against insured door-to-door bike carriers.',
+      },
+      {
         label: '2026 Car Transport from Kolkata Closed Carrier Rate Card',
         href: '/blogs/car-transport-from-kolkata-cost-carrier-guide',
         description: 'Shipping a car alongside your motorcycle? Check our 10-city hydraulic car carrier rates.',
@@ -1612,11 +1617,11 @@ export const BLOG_POSTS: BlogPost[] = [
   },
 
   // ============================================================================
-  // POST 4 — WEEK 4: TRAIN PARCEL VS PACKERS & MOVERS BIKE SHIFTING KOLKATA
+  // POST 4 — WEEK 4: TRAIN PARCEL VS PACKERS & MOVERS BIKE SHIFTING KOLKATA (PUBLISHED)
   // ============================================================================
   {
     slug: 'train-parcel-vs-packers-and-movers-bike-shifting-kolkata',
-    isPublished: false,
+    isPublished: true,
     publishWeek: 'Week 4',
     sprintSchedule: 'Week 2 (Post 4)',
     contentFormat: 'Head-to-Head Comparison (Pros, Cons, Hidden Costs)',
@@ -1629,16 +1634,16 @@ export const BLOG_POSTS: BlogPost[] = [
     metaDescription:
       'Comparing Indian Railways bike parcel from Howrah/Sealdah/Santragachi vs private packers and movers in Kolkata? See real hidden costs (porter tips, gunny packing, demurrage) vs door-to-door crated shifting.',
     excerpt:
-      'Before booking your bike in a train parcel van at Howrah, Sealdah, or Santragachi station, compare the real out-of-pocket costs—including station touts, gunny-bag scratches, and brake-van stacking—against door-to-door packers and movers.',
+      'Before booking your bike in a train parcel van at Howrah, Sealdah, Shalimar, or Santragachi station, compare the real out-of-pocket costs—including station touts, gunny-bag scratches, and brake-van stacking—against door-to-door packers and movers.',
     introParagraphs: [
       'Every week, students and IT professionals in Kolkata ask whether it is cheaper to parcel their motorcycle by train from Howrah, Sealdah, Shalimar, or Santragachi station rather than hiring private packers and movers.',
-      'On paper, the official Indian Railways luggage or parcel receipt looks inexpensive (₹2,200 to ₹3,500). However, once you add riding to the station, paying unlicensed station packers for gunny-bag stitching, railway porter loading fees, destination station unloading tips, and repairing broken indicators or dented fuel tanks, the real cost tells a very different story.',
+      'On paper, the official Indian Railways luggage or parcel receipt looks inexpensive (₹2,200 to ₹3,500). However, once you add riding to the station, paying unlicensed station packers for gunny-bag stitching, railway porter loading fees, destination station unloading tips, cab fares at both ends, and repairing broken indicators or dented fuel tanks, the real cost tells a very different story.',
     ],
     category: 'Comparison & Buyer Guides',
     categorySlug: 'comparison-guides',
     publishedDate: '2026-02-05',
-    updatedDate: '2026-11-15',
-    readTime: '8 min read',
+    updatedDate: '2026-11-30',
+    readTime: '10 min read',
     author: {
       name: 'Bharat Relocators Automotive Desk',
       role: 'Two-Wheeler Logistics Specialist',
@@ -1652,6 +1657,7 @@ export const BLOG_POSTS: BlogPost[] = [
       'howrah station bike parcel charges',
       'train vs packers and movers bike transport kolkata',
       'sealdah station bike parcel rules',
+      'santragachi bike parcel charges',
     ],
     tags: [
       'Howrah Bike Parcel',
@@ -1659,10 +1665,22 @@ export const BLOG_POSTS: BlogPost[] = [
       'Bike Shifting Comparison',
       'Two Wheeler Safety',
     ],
+    priceSnapshots: [
+      { label: 'Base Train Receipt', value: '₹2,200 – ₹3,500' },
+      { label: 'Real Train Spend', value: '₹4,100 – ₹5,600' },
+      { label: 'Door-to-Door Mover', value: '₹4,400 – ₹6,200', highlight: true },
+    ],
+    topicBadges: [
+      'Hidden Station Fees Breakdown',
+      '8-Route Cost Comparison',
+      'Luggage vs Parcel Rules',
+      'Damage & GST Claim Guide',
+    ],
+    ctaLabel: 'Read Complete 2026 Comparison',
     quickAnswer: {
       headline: 'Quick Answer: Train Bike Parcel (Howrah/Sealdah) vs. Packers & Movers (2026 Reality Check)',
       summary:
-        'While the base railway parcel receipt from Howrah or Sealdah costs ₹2,200–₹3,500, total out-of-pocket spend after station packing, porter tips, fuel draining, and auto/cab commutes at both ends reaches ₹4,100–₹5,600—with high risk of indicator breakage and tank dents inside stacked railway brake vans. Private Packers & Movers cost ₹4,800–₹6,500 for 100% door-to-door 4-layer foam & wheel-chock carrier delivery.',
+        'While the base railway parcel receipt from Howrah or Sealdah costs ₹2,200–₹3,500, total out-of-pocket spend after station packing, porter tips, fuel draining, and auto/cab commutes at both ends reaches ₹4,100–₹5,600—with high risk of indicator breakage and tank dents inside stacked railway brake vans. Private Packers & Movers cost ₹4,400–₹6,500 for 100% door-to-door 4-layer foam & wheel-chock carrier delivery.',
       columnHeaders: {
         col1: 'Comparison Factor',
         col2: 'Train Parcel (Howrah / Sealdah)',
@@ -1675,7 +1693,7 @@ export const BLOG_POSTS: BlogPost[] = [
           homeSize: 'Total Real Out-of-Pocket Cost (Kolkata -> Blr)',
           localCost: '₹4,100 – ₹5,600 (With Station Fees)',
           intercityCost: '₹4,800 – ₹6,200 (All-Inclusive)',
-          truckType: 'Only ₹700–₹900 real difference',
+          truckType: 'Only ₹600–₹800 real difference',
           crewSize: 'Zero hidden porter tips',
           duration: 'Fixed Written Bill',
         },
@@ -1705,10 +1723,10 @@ export const BLOG_POSTS: BlogPost[] = [
         },
       ],
       inclusionsSummary: [
-        'Skip 4-hour queues at Howrah Parcel Office or Santragachi Coaching Complex',
+        'Skip 4-hour queues at Howrah Parcel Office, Sealdah RMS, or Santragachi Coaching Complex',
         'No dry-battery / empty-tank stranded bike push outside the destination railway station',
-        'No ₹20/hour railway wharfage/demurrage penalty if your flight or train is delayed',
-        'Guaranteed dent-free delivery with pre-move and post-move photo inspection',
+        'No ₹20–₹50/hour railway wharfage/demurrage penalty if your flight or train is delayed',
+        'Guaranteed dent-free delivery with signed Vehicle Condition Report (VCR) and 100% claimable GST bill',
       ],
     },
     articleSections: [
@@ -1717,77 +1735,121 @@ export const BLOG_POSTS: BlogPost[] = [
         badge: 'Ground Reality at Howrah & Sealdah',
         heading: 'Why a "₹2,500 Train Bike Parcel" Actually Costs Over ₹5,000',
         paragraphs: [
-          'If you take your bike to the Howrah RMS Parcel Office or Sealdah Parcel Complex, the official railway tariff is calculated by weight and distance plus a 2% development surcharge. However, Indian Railways does not pack your motorcycle or load it onto the brake van for you.',
-          'Outside the parcel gate, informal packers charge ₹600 to ₹1,000 to empty your petrol tank (keeping the siphoned petrol), wrap dry paddy straw around the tank, and stitch coarse jute gunny bags that rub against clear-coat paint during 1,800 km of train vibration. At the destination station (such as SMVT Bengaluru or Secunderabad), your bike arrives with a bone-dry fuel tank and disconnected battery, forcing you to push it to the nearest petrol pump.',
+          'If you take your bike to the Howrah RMS Parcel Office, Sealdah Parcel Complex, or Santragachi Coaching Yard, the official railway tariff is calculated by weight and distance plus a 2% development surcharge. However, Indian Railways does not pack your motorcycle or load it onto the brake van for you.',
+          'Outside the parcel gate, informal packers charge ₹600 to ₹1,000 to empty your petrol tank (keeping the siphoned petrol), wrap dry paddy straw around the tank, and stitch coarse jute gunny bags that rub against clear-coat paint during 1,800 km of train vibration. At the destination station (such as SMVT Bengaluru, Secunderabad, or New Delhi), your bike arrives with a bone-dry fuel tank and disconnected battery, forcing you to carry a petrol bottle or push the bike to the nearest fuel station.',
         ],
         bullets: [
-          'Base Railway Parcel Receipt (Kolkata to Bangalore/Delhi): ₹2,200 – ₹3,400',
-          'Station Gate Gunny Bag Packing & Siphoned Petrol Loss: ₹700 – ₹1,100',
-          'Origin & Destination Station Porter/Loading Handling Fees: ₹600 – ₹1,000',
+          'Base Railway Parcel Receipt (Kolkata to Bangalore/Delhi): ₹2,200 – ₹3,400 (varies by P-Scale vs R-Scale train)',
+          'Station Gate Gunny Bag Packing & Siphoned Petrol Loss: ₹700 – ₹1,100 (unbilled cash)',
+          'Origin & Destination Station Porter/Loading Handling Fees: ₹600 – ₹1,000 (cash tips to avoid rough handling)',
           'Cab/Auto Fare to Return Home from Howrah & Reach Destination Station: ₹600 – ₹900',
+        ],
+      },
+      {
+        id: 'luggage-vs-parcel-howrah-santragachi-rules',
+        badge: 'Eastern & South Eastern Railway Rules',
+        heading: 'Railway "Luggage" vs. "Parcel" Booking Rules at Howrah, Sealdah, Shalimar & Santragachi',
+        paragraphs: [
+          'Indian Railways operates two completely different two-wheeler booking channels: Luggage Booking (only if you hold a confirmed passenger ticket on the exact same train) and Parcel Booking (when you are flying or travelling separately). Luggage booking carries a slightly higher per-kg rate but travels in the SLR brake van of your train if space is available; Parcel booking puts your bike in a station queue until a parcel van on that route has capacity—which often takes 2 to 5 days of waiting in an open-air platform yard.',
+          'Additionally, once the train arrives at the destination station, Indian Railways grants only a short free clearance window (typically 6 to 12 hours depending on station class) before hourly Wharfage/Demurrage penalties (₹20 to ₹50 per hour) start accruing—meaning a delayed flight or weekend arrival can easily add ₹800+ in station storage fines.',
+        ],
+        bullets: [
+          'Check-In Cutoff: You must arrive at Howrah/Sealdah/Santragachi parcel office at least 3 to 4 hours before train departure with original RC, Aadhaar/PAN, and printed PNR (for Luggage)',
+          'Zero-Drop Fuel Rule: Railway inspectors check the tank with a dipstick/torch—even 50 ml of petrol triggers a ₹1,000–₹5,000 safety fine under the Railways Act',
+          'Station Liability Cap: Unless you pay an extra 1%–2% declared-value percentage charge at the railway counter, standard railway compensation for a crushed headlamp or bent fork is capped at just ₹50 per kg',
+        ],
+      },
+      {
+        id: 'ev-scooters-and-royal-enfield-train-risks',
+        badge: 'Cruiser & EV Safety Advisory',
+        heading: 'Why Electric Scooters (Ola/Ather) & 195 kg Royal Enfields Face Extra Risks in Train Brake Vans',
+        paragraphs: [
+          'Two categories of two-wheelers suffer disproportionately at railway parcel offices: heavy 190+ kg cruisers (Royal Enfield Classic 350, Meteor, Himalayan, Interceptor 650) and lithium-ion electric scooters (Ola S1 Pro, Ather 450X, TVS iQube, Bajaj Chetak). Heavy cruisers are difficult for two station porters to lift through narrow 4-foot-high SLR brake-van doors without scraping the exhaust bend pipe, bending clutch/brake levers, or cracking the headlamp cowl.',
+          'Meanwhile, many railway parcel offices strictly refuse electric scooters with non-removable lithium-ion battery packs under hazardous-goods fire circulars—or require disconnecting/removing the battery completely, which voids OEM waterproof seals. On Bharat Relocators’ enclosed wheel-chock road carriers, both 195 kg cruisers (in custom 12mm pinewood crates) and EV scooters (at 35%–50% SoC in Vacation Mode) travel upright with zero door-height scraping.',
+        ],
+        bullets: [
+          'Royal Enfield / Matte-Paint Cruisers: Jute gunny twine + rail vibration leaves permanent dull scuff patches on matte-black tanks; our 4mm EPE foam inner layer eliminates abrasion completely',
+          'Electric Scooters (Ola / Ather / TVS iQube): Accepted seamlessly on our dry lower-deck road carriers with foam TFT-console shields and boxed portable chargers',
+          'Doorstep Inspection: We wrap and crate your bike right outside your Kolkata residence (Haltu, Behala, Salt Lake, New Town) so you verify every protective layer before dispatch',
         ],
       },
     ],
     corridorTableMeta: {
-      badge: 'Route Cost Comparison',
+      badge: '8-Route Cost Comparison',
       heading: 'Train Parcel Total Spend vs. Door-to-Door Bike Mover Rates from Kolkata',
-      subtitle: 'Comparing realistic all-in station parcel spend against Bharat Relocators door-to-door enclosed carrier rates.',
+      subtitle: 'Comparing realistic all-in station parcel spend (receipt + packing + porters + cabs) against Bharat Relocators door-to-door enclosed carrier rates.',
       headers: {
         col1: 'Corridor from Kolkata',
         col2: 'Base Train Receipt',
-        col3: 'Real Train Cost (With Station Fees)',
+        col3: 'Real Train Cost (All-In)',
         col4: 'Bharat Relocators Door-to-Door',
-        col5: 'With Wooden Crate',
+        col5: 'With Pinewood Crate',
         col6: 'Winner on Value',
       },
     },
     corridorRates: [
       {
         corridor: 'Kolkata (Howrah) to Bangalore (SMVT)',
-        distanceKm: '1,950 km',
-        oneBhk: '₹2,600 – ₹3,200',
-        twoBhk: '₹4,400 – ₹5,400',
-        threeBhk: '₹4,800 – ₹6,200',
+        distanceKm: '₹2,600 – ₹3,200',
+        oneBhk: '₹4,400 – ₹5,400',
+        twoBhk: '₹4,800 – ₹6,200',
+        threeBhk: '₹6,800 – ₹8,500',
         duration: 'Door-to-Door Mover',
       },
       {
         corridor: 'Kolkata (Howrah) to Hyderabad (Secunderabad)',
-        distanceKm: '1,580 km',
-        oneBhk: '₹2,200 – ₹2,800',
-        twoBhk: '₹3,900 – ₹4,800',
-        threeBhk: '₹4,400 – ₹5,600',
+        distanceKm: '₹2,200 – ₹2,800',
+        oneBhk: '₹3,900 – ₹4,800',
+        twoBhk: '₹4,400 – ₹5,600',
+        threeBhk: '₹6,200 – ₹7,800',
         duration: 'Door-to-Door Mover',
       },
       {
         corridor: 'Kolkata (Howrah/Sealdah) to New Delhi',
-        distanceKm: '1,450 km',
-        oneBhk: '₹2,300 – ₹2,900',
-        twoBhk: '₹4,000 – ₹5,000',
-        threeBhk: '₹4,500 – ₹5,800',
+        distanceKm: '₹2,300 – ₹2,900',
+        oneBhk: '₹4,000 – ₹5,000',
+        twoBhk: '₹4,500 – ₹5,800',
+        threeBhk: '₹6,300 – ₹8,000',
         duration: 'Door-to-Door Mover',
       },
       {
-        corridor: 'Kolkata (Howrah/Shalimar) to Pune / Mumbai',
-        distanceKm: '1,960 – 2,050 km',
-        oneBhk: '₹2,800 – ₹3,500',
-        twoBhk: '₹4,700 – ₹5,800',
-        threeBhk: '₹5,200 – ₹6,500',
+        corridor: 'Kolkata (Howrah/Santragachi) to Pune',
+        distanceKm: '₹2,700 – ₹3,400',
+        oneBhk: '₹4,600 – ₹5,600',
+        twoBhk: '₹5,000 – ₹6,300',
+        threeBhk: '₹7,000 – ₹8,800',
+        duration: 'Door-to-Door Mover',
+      },
+      {
+        corridor: 'Kolkata (Howrah/Shalimar) to Mumbai (CSMT/LTT)',
+        distanceKm: '₹2,800 – ₹3,500',
+        oneBhk: '₹4,700 – ₹5,800',
+        twoBhk: '₹5,200 – ₹6,500',
+        threeBhk: '₹7,200 – ₹9,200',
         duration: 'Door-to-Door Mover',
       },
       {
         corridor: 'Kolkata (Howrah) to Chennai Central',
-        distanceKm: '1,660 km',
-        oneBhk: '₹2,400 – ₹3,000',
-        twoBhk: '₹4,100 – ₹5,100',
-        threeBhk: '₹4,600 – ₹5,900',
+        distanceKm: '₹2,400 – ₹3,000',
+        oneBhk: '₹4,100 – ₹5,100',
+        twoBhk: '₹4,600 – ₹5,900',
+        threeBhk: '₹6,400 – ₹8,200',
+        duration: 'Door-to-Door Mover',
+      },
+      {
+        corridor: 'Kolkata (Sealdah/Howrah) to Siliguri / Guwahati',
+        distanceKm: '₹1,400 – ₹2,100',
+        oneBhk: '₹2,900 – ₹3,900',
+        twoBhk: '₹3,600 – ₹4,900',
+        threeBhk: '₹5,400 – ₹6,900',
         duration: 'Door-to-Door Mover',
       },
       {
         corridor: 'Kolkata to Bhubaneswar / Puri (Short Haul)',
-        distanceKm: '440 – 500 km',
-        oneBhk: '₹900 – ₹1,300',
-        twoBhk: '₹2,100 – ₹2,700',
-        threeBhk: '₹3,500 – ₹4,500',
+        distanceKm: '₹900 – ₹1,300',
+        oneBhk: '₹2,100 – ₹2,700',
+        twoBhk: '₹3,200 – ₹4,200',
+        threeBhk: '₹4,800 – ₹6,000',
         duration: 'Train OK for <500km',
       },
     ],
@@ -1855,7 +1917,7 @@ export const BLOG_POSTS: BlogPost[] = [
       sectionTitle: 'When to Choose Train vs. Door-to-Door Movers in Kolkata',
       shuttleHeadline: 'Honest Verdict: Which Option Suits Your Bike?',
       shuttleDesc:
-        'If you are moving a 10-year-old commuter bike a short distance (e.g., Howrah to Bhubaneswar or Ranchi on the same direct train you are boarding as a passenger via a Luggage Ticket), Indian Railways can work if you supervise the loading yourself. For distances over 700 km or any modern scooter, 150cc+ motorcycle, or Royal Enfield, door-to-door enclosed road carriers are safer and comparable in total cost.',
+        'If you are moving an older commuter bike a short distance (e.g., Howrah to Bhubaneswar or Ranchi on the same direct train you are boarding as a passenger via a Luggage Ticket), Indian Railways can work if you supervise the loading yourself. For distances over 700 km or any modern scooter, EV, 150cc+ motorcycle, or Royal Enfield, door-to-door enclosed road carriers from our Haltu (17, Ramlal Bazar Rd) or Behala (217, Parui Kacha Rd) hubs are safer and comparable in total cost.',
       shuttleRates: [
         {
           vehicle: 'Indian Railways Luggage Ticket (Same Train)',
@@ -1865,14 +1927,14 @@ export const BLOG_POSTS: BlogPost[] = [
         },
         {
           vehicle: 'Bharat Relocators Enclosed Wheel-Chock Carrier',
-          capacity: 'Best for 500–2,200 km & All Modern/Cruiser Bikes',
+          capacity: 'Best for 500–2,200 km & All Modern/EV/Cruiser Bikes',
           chargePerTrip: '₹4,400 – ₹7,500 door-to-door',
           applicableZones: 'PAN India doorstep pickup from Haltu, Behala, New Town & Salt Lake',
         },
       ],
       gstHeadline: 'Corporate Reimbursement Eligibility: Railway Receipt vs. Mover GST Bill',
       gstDesc:
-        'Many corporate HR portals reject informal cash receipts paid to railway station packers and porters (which make up 40% of train parcel spend). Bharat Relocators issues a single consolidated GST tax invoice covering packing, crating, and transport so 100% of your cost is reimbursable.',
+        'Many corporate HR portals reject informal cash receipts paid to railway station packers and porters (which make up 40% of train parcel spend). Bharat Relocators issues a single consolidated GST tax invoice (GSTIN: 19AAWFB0500G1ZL) covering packing, crating, and transport so 100% of your cost is reimbursable.',
       gstTypes: [
         {
           rate: '100% Claimable Single GST Invoice (Bharat Relocators)',
@@ -1903,6 +1965,20 @@ export const BLOG_POSTS: BlogPost[] = [
         description:
           'Verify official station-to-station two-wheeler parcel weight slabs and wharfage rules.',
       },
+      {
+        label: 'Parivahan Sewa Official Vehicle RC & NOC Portal',
+        url: 'https://vahan.parivahan.gov.in/',
+        authority: 'Ministry of Road Transport & Highways (MoRTH)',
+        description:
+          'Verify your two-wheeler RC registration details and interstate Form 28 NOC guidelines.',
+      },
+      {
+        label: 'Official Government of India GST Portal — Verify Taxpayer (19AAWFB0500G1ZL)',
+        url: 'https://services.gst.gov.in/services/searchtp',
+        authority: 'Goods and Services Tax Network (Government of India)',
+        description:
+          'Verify Bharat Relocators’ active West Bengal GSTIN (19AAWFB0500G1ZL) for 100% claimable corporate bike shifting bills.',
+      },
     ],
     internalLinks: [
       {
@@ -1911,9 +1987,29 @@ export const BLOG_POSTS: BlogPost[] = [
         description: 'Book scratch-free 4-layer foam or wooden-crated two-wheeler transport from your doorstep.',
       },
       {
+        label: '2026 Bike Transport from Kolkata Cost & Wooden Crating Guide',
+        href: '/blogs/bike-transport-kolkata-charges-wooden-crating-guide',
+        description: 'View our complete 10-city bike carrier tariff, Royal Enfield crating, and EV rules.',
+      },
+      {
+        label: '2026 Car Transport from Kolkata Closed Carrier Rate Card',
+        href: '/blogs/car-transport-from-kolkata-cost-carrier-guide',
+        description: 'Shifting a four-wheeler too? Compare 10-city enclosed car carrier costs.',
+      },
+      {
+        label: '2026 Kolkata Packers & Movers Rate Card (1BHK–3BHK)',
+        href: '/blogs/packers-and-movers-kolkata-charges-rate-card',
+        description: 'Bundle your bike with your household move from Kolkata and save ₹1,500–₹2,500.',
+      },
+      {
         label: 'Read Verified Customer Reviews (4.9★ across 306+ Moves)',
         href: '/testimonials',
         description: 'See how Kolkata bike owners rate our zero-dent interstate motorcycle delivery.',
+      },
+      {
+        label: 'Request a Fixed Written Bike Shifting Quote',
+        href: '/get-a-quote',
+        description: 'Get an all-inclusive doorstep bike transport quote in under 3 hours.',
       },
     ],
     faqs: [
@@ -1928,9 +2024,34 @@ export const BLOG_POSTS: BlogPost[] = [
           'Railway brake vans carry heavy commercial consignments, metal machinery crates, and agricultural sacks alongside two-wheelers. Without wheel chocks or rigid wooden crating, sudden train braking or manual unloading at intermediate junctions causes adjacent cargo to crush plastic fenders, indicators, and handlebars.',
       },
       {
+        question: 'How much do station packers and porters charge at Howrah or Sealdah station?',
+        answer:
+          'While official Indian Railways freight starts around ₹2,200–₹3,200 for metro routes, informal station packers charge ₹600–₹1,000 for straw and gunny-bag wrapping, and station porters typically charge ₹300–₹500 at origin and another ₹300–₹500 at destination—pushing your real spend to ₹4,100–₹5,600.',
+      },
+      {
+        question: 'Can I send an electric scooter (Ola S1 Pro / Ather 450X) by train parcel from Howrah?',
+        answer:
+          'Most railway parcel offices restrict or refuse electric scooters with built-in lithium-ion batteries due to railway fire-safety circulars. Bharat Relocators transports electric scooters smoothly in enclosed road carriers (kept at 35%–50% SoC in Vacation Mode) with doorstep pickup and delivery.',
+      },
+      {
+        question: 'How much compensation does Indian Railways pay if my bike gets damaged in transit?',
+        answer:
+          'Unless you pay an extra declared-value percentage charge at the booking counter, standard Indian Railways liability for damaged parcels is capped at just ₹50 per kg—which barely covers a single broken indicator or repainted fuel tank. With Bharat Relocators, you can opt for comprehensive IDV-based All-Risk Transit Insurance.',
+      },
+      {
         question: 'Does Bharat Relocators pick up bikes directly from my home in Kolkata?',
         answer:
-          'Yes. Our crew comes directly to your apartment in Haltu, Behala, Salt Lake, New Town, or anywhere in Greater Kolkata, completes the 4-layer foam/bubble packing in front of you, logs the signed Condition Report, and delivers the bike right to your new doorstep.',
+          'Yes. Our crew comes directly to your apartment in Haltu, Behala, Salt Lake, New Town, Jadavpur, or anywhere in Greater Kolkata, completes the 4-layer foam/bubble packing in front of you, logs the signed Condition Report, and delivers the bike right to your new doorstep.',
+      },
+      {
+        question: 'Can I claim my bike transport bill from my company if I use packers and movers instead of Indian Railways?',
+        answer:
+          'Yes—in fact, corporate HR portals prefer a single consolidated GST Tax Invoice (GSTIN: 19AAWFB0500G1ZL) and Consignment Note (LR) from Bharat Relocators because 100% of your packing, crating, and transport cost is documented on one tax-compliant bill, unlike unbilled cash paid to station porters.',
+      },
+      {
+        question: 'When is Indian Railways still a better choice than private packers and movers?',
+        answer:
+          'If you are shifting an older commuter bike a short distance under 500 km (like Howrah to Bhubaneswar or Ranchi) and you are personally travelling on the exact same direct train with a Luggage Ticket so you can supervise loading and unloading yourself, Indian Railways can be economical.',
       },
     ],
   },
