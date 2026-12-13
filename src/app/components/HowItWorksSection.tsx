@@ -2,6 +2,8 @@
 
 import React, { useEffect, useRef } from 'react';
 import Link from 'next/link';
+import SectionLabel from '@/components/ui/SectionLabel';
+import { SnowCap } from '@/components/WinterDecorations';
 
 interface Step {
   step: string;
@@ -141,9 +143,9 @@ export default function HowItWorksSection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16 reveal">
-          <span className="inline-block bg-red-50 text-[#E53935] text-xs font-semibold uppercase tracking-[0.08em] px-4 py-1.5 rounded-full mb-4 border border-red-200">
+          <SectionLabel className="mb-4">
             How It Works
-          </span>
+          </SectionLabel>
           <h2 className="text-3xl sm:text-4xl lg:text-[2.6rem] font-display font-bold text-[#082F52] mb-4 tracking-tight">
             Our 4-Step Seamless Moving Process
           </h2>
@@ -161,6 +163,7 @@ export default function HowItWorksSection() {
               className="reveal relative bg-white rounded-2xl p-6 sm:p-7 border-2 border-[#082F52] shadow-[0_4px_16px_rgba(8,47,82,0.08)] hover:border-[#F28A32] hover:shadow-[0_12px_28px_-6px_rgba(242,138,50,0.18),0_6px_16px_-4px_rgba(229,57,53,0.15)] hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group"
               style={{ transitionDelay: `${index * 80}ms` }}
             >
+              <SnowCap variant="card" tone="light" className="absolute -top-2.5 left-5 right-5 h-3 z-20" />
               <div>
                 <div className="flex items-center justify-between mb-5">
                   <div className="w-11 h-11 rounded-xl bg-slate-100 text-[#082F52] flex items-center justify-center group-hover:bg-[#E53935] group-hover:text-white transition-all duration-200 border border-slate-200/60">

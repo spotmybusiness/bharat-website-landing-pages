@@ -3,6 +3,8 @@
 import React, { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import AppImage from '@/components/ui/AppImage';
+import SectionLabel from '@/components/ui/SectionLabel';
+import { SnowCap, MinimalPineTree } from '@/components/WinterDecorations';
 
 interface ServiceItem {
   id: string;
@@ -212,14 +214,14 @@ export default function ServicesSection() {
     <section
       id="services"
       ref={sectionRef}
-      className="py-24 bg-white dot-pattern relative"
+      className="py-24 bg-gradient-to-b from-sky-50/75 via-white to-white dot-pattern relative"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-14 reveal">
-          <span className="inline-block bg-red-50 text-[#E53935] text-xs font-semibold uppercase tracking-[0.08em] px-4 py-1.5 rounded-full mb-4 border border-red-200">
+          <SectionLabel className="mb-4">
             Comprehensive Relocation Suite
-          </span>
+          </SectionLabel>
           <h2 className="text-3xl sm:text-4xl lg:text-[2.6rem] font-display font-bold text-[#082F52] mb-4 tracking-tight">
             Specialized Services Built for Safety
           </h2>
@@ -254,10 +256,13 @@ export default function ServicesSection() {
         {/* 6 Services Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {filteredServices.map((service) => (
-            <div
-              key={service.id}
-              className="service-card relative bg-white rounded-3xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-xl transition-all duration-300 group flex flex-col justify-between animate-in fade-in duration-300"
-            >
+            <div key={service.id} className="relative flex flex-col">
+              <SnowCap
+                variant="card"
+                tone="light"
+                className="absolute -top-2.5 left-6 right-6 h-3.5 z-20"
+              />
+              <div className="service-card relative flex-1 bg-white rounded-3xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-xl transition-all duration-300 group flex flex-col justify-between animate-in fade-in duration-300">
               {/* Image & Overlay */}
               <div>
                 <Link
@@ -325,12 +330,14 @@ export default function ServicesSection() {
                   <span>Contact for Details</span><span className="text-sm">&rsaquo;</span>
                 </a>
               </div>
+              </div>
             </div>
           ))}
         </div>
 
         {/* Global Logistics Assurance Banner */}
-        <div className="mt-16 reveal">
+        <div className="mt-16 reveal relative">
+          <SnowCap variant="card" tone="light" className="absolute -top-2.5 left-8 right-8 h-3.5 z-20" />
           <div className="bg-[#082F52] rounded-3xl p-6 sm:p-8 text-white flex flex-col md:flex-row items-center justify-between gap-6 border border-white/10 shadow-xl">
             <div className="flex items-center gap-4">
               <div className="w-12 h-12 rounded-2xl bg-[#E53935] text-white flex items-center justify-center flex-shrink-0 shadow-md">
@@ -371,6 +378,22 @@ export default function ServicesSection() {
             </a>
           </div>
         </div>
+      </div>
+
+      {/* Quiet snow-dusted pine clusters framing the Services bottom horizon */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute bottom-0 left-6 hidden items-end gap-1.5 opacity-85 lg:flex"
+      >
+        <MinimalPineTree size={18} />
+        <MinimalPineTree size={25} withStar />
+      </div>
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute bottom-0 right-24 hidden items-end gap-1.5 opacity-85 lg:flex"
+      >
+        <MinimalPineTree size={24} withStar />
+        <MinimalPineTree size={17} />
       </div>
     </section>
   );

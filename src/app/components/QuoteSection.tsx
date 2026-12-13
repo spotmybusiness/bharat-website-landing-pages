@@ -242,7 +242,7 @@ export default function QuoteSection() {
             className="lg:col-span-7 reveal relative"
             style={{ transitionDelay: '100ms' }}
           >
-            <SnowCap variant="card" className="absolute -top-2.5 left-8 right-8 h-3.5 z-20 opacity-95" />
+            <SnowCap variant="card" tone="light" className="absolute -top-2.5 left-8 right-8 h-3.5 z-20 opacity-95" />
             <div className="bg-white rounded-3xl shadow-2xl p-6 sm:p-8 text-foreground border border-border">
               <div className="flex items-center justify-between pb-4 mb-6 border-b border-border">
                 <div className="flex items-center gap-2.5">

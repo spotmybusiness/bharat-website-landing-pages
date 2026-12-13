@@ -3,6 +3,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
+import SectionLabel from '@/components/ui/SectionLabel';
 import { getReviewSlug, getWeekendReviews, ReviewItem } from '@/data/reviews';
 
 export type GoogleReviewItem = ReviewItem;
@@ -301,9 +302,9 @@ export default function TestimonialsSection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center mb-14">
-          <span className="inline-block bg-red-50 text-[#E53935] text-xs font-semibold uppercase tracking-[0.08em] px-4 py-1.5 rounded-full mb-4 border border-red-200">
+          <SectionLabel className="mb-4">
             Customer Testimonials
-          </span>
+          </SectionLabel>
 
           <h2
             id="testimonials-heading"

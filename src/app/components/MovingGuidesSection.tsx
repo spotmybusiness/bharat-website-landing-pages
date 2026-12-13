@@ -1,5 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
+import SectionLabel from '@/components/ui/SectionLabel';
 
 export default function MovingGuidesSection() {
   return (
@@ -11,9 +12,9 @@ export default function MovingGuidesSection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-12">
-          <span className="inline-block bg-red-50 text-[#E53935] text-xs font-semibold uppercase tracking-[0.08em] px-4 py-1.5 rounded-full mb-4 border border-red-200">
+          <SectionLabel className="mb-4">
             2026 Relocation Knowledge Hub
-          </span>
+          </SectionLabel>
           <h2
             id="moving-guides-heading"
             className="text-3xl sm:text-4xl lg:text-[2.6rem] font-display font-bold text-[#082F52] mb-4 tracking-tight leading-tight"

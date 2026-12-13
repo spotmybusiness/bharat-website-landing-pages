@@ -1,6 +1,8 @@
 'use client';
 
 import React, { useState, useEffect, useRef } from 'react';
+import SectionLabel from '@/components/ui/SectionLabel';
+import { MinimalPineTree } from '@/components/WinterDecorations';
 
 const faqs = [
   {
@@ -55,9 +57,9 @@ export default function FAQSection() {
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center mb-16 reveal">
-          <span className="inline-block bg-red-50 text-[#E53935] text-xs font-semibold uppercase tracking-[0.08em] px-4 py-1.5 rounded-full mb-4 border border-red-200">
+          <SectionLabel className="mb-4">
             Frequently Asked Questions
-          </span>
+          </SectionLabel>
           <h2 className="text-3xl sm:text-4xl lg:text-[2.6rem] font-display font-bold text-[#082F52] mb-4 tracking-tight">
             Clear Answers to Common Questions
           </h2>
@@ -165,6 +167,22 @@ export default function FAQSection() {
             </a>
           </div>
         </div>
+      </div>
+
+      {/* Quiet pine silhouettes framing bottom corners before QuoteSection */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute bottom-0 left-6 hidden items-end gap-1.5 opacity-85 lg:flex"
+      >
+        <MinimalPineTree size={18} />
+        <MinimalPineTree size={25} withStar />
+      </div>
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute bottom-0 right-24 hidden items-end gap-1.5 opacity-85 lg:flex"
+      >
+        <MinimalPineTree size={24} withStar />
+        <MinimalPineTree size={17} />
       </div>
     </section>
   );

@@ -2,6 +2,7 @@
 
 import React, { useEffect, useRef } from 'react';
 import AppImage from '@/components/ui/AppImage';
+import SectionLabel from '@/components/ui/SectionLabel';
 import { BUSINESS } from '@/lib/business';
 
 const keyPillars = [
@@ -142,9 +143,9 @@ export default function AboutSection() {
 
           {/* Right Column: Editorial About Content */}
           <div className="lg:col-span-7 reveal">
-            <span className="inline-block bg-red-50 text-[#E53935] text-xs font-semibold uppercase tracking-[0.08em] px-4 py-1.5 rounded-full mb-4 border border-red-200">
+            <SectionLabel className="mb-4">
               About Bharat Relocators
-            </span>
+            </SectionLabel>
 
             <h2 className="text-3xl sm:text-4xl lg:text-[2.6rem] font-display font-bold text-[#082F52] mb-5 leading-tight tracking-tight">
               Moving More Than Belongings.{' '}

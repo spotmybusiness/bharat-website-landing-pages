@@ -459,32 +459,32 @@
      LIGHT-THEME WINTER & CHRISTMAS TOKENS
      ================================================ */
   :root {
-    --winter-snow-fill: rgba(255, 255, 255, 0.97);
-    --winter-snow-shade: rgba(108, 162, 214, 0.72);
-    --winter-snow-shadow: drop-shadow(0 2px 4px rgba(15, 72, 128, 0.22));
-    --winter-frost-stroke: rgba(74, 134, 194, 0.44);
-    --winter-wire-stroke: rgba(115, 148, 184, 0.5);
+    --winter-snow-fill: rgba(255, 255, 255, 0.98);
+    --winter-snow-shade: rgba(74, 144, 214, 0.85);
+    --winter-snow-shadow: drop-shadow(0 2px 5px rgba(15, 72, 128, 0.24));
+    --winter-frost-stroke: rgba(54, 122, 194, 0.65);
+    --winter-wire-stroke: rgba(8, 47, 82, 0.58);
     --winter-pine-fill: #245740;
     --winter-pine-deep: #183E2D;
   }
 
   @keyframes winter-twinkle {
     0%, 100% {
-      opacity: 0.48;
-      transform: scale(0.94);
+      opacity: 0.56;
+      transform: scale(0.95);
     }
     50% {
       opacity: 1;
-      transform: scale(1.08);
+      transform: scale(1.1);
     }
   }
 
   @keyframes winter-frost-breathe {
     0%, 100% {
-      opacity: 0.22;
+      opacity: 0.44;
     }
     50% {
-      opacity: 0.36;
+      opacity: 0.64;
     }
   }
 
