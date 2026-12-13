@@ -1,4 +1,5 @@
 import React from 'react';
+import { SnowCap, MinimalPineTree } from '@/components/WinterDecorations';
 
 interface StatItem {
   display: string;
@@ -22,6 +23,21 @@ export default function StatsSection() {
       aria-label="Verified relocation statistics"
       className="bg-[#082f52] py-16 relative overflow-hidden border-y border-white/10 shadow-lg text-white"
     >
+      <SnowCap variant="banner" className="absolute top-0 left-0 right-0 h-2.5 z-20 opacity-85" />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute bottom-0.5 left-5 hidden items-end gap-1 opacity-75 lg:flex z-10"
+      >
+        <MinimalPineTree size={16} />
+        <MinimalPineTree size={22} withStar />
+      </div>
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute bottom-0.5 right-5 hidden items-end gap-1 opacity-75 lg:flex z-10"
+      >
+        <MinimalPineTree size={22} withStar />
+        <MinimalPineTree size={16} />
+      </div>
       {/* Background decoration */}
       <div className="absolute top-0 right-1/4 w-96 h-96 bg-accent/10 rounded-full blur-3xl pointer-events-none" />
       <div className="absolute bottom-0 left-1/4 w-96 h-96 bg-[#F28A32]/10 rounded-full blur-3xl pointer-events-none" />

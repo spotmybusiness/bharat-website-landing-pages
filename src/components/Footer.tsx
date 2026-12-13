@@ -1,6 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { BUSINESS } from '@/lib/business';
+import { SnowCap, MinimalPineTree } from '@/components/WinterDecorations';
 
 const serviceLinks = [
   { name: 'Household Shifting', href: '/household-shifting' },
@@ -61,11 +62,29 @@ function ClockIcon() {
 export default function Footer() {
   return (
     <footer id="contact" className="bg-[#071A2B] text-white pt-20 pb-10 border-t border-white/10 relative overflow-hidden w-full max-w-full">
+      <SnowCap variant="banner" className="absolute top-0 left-0 right-0 h-3 z-20 opacity-90" />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute top-2.5 left-4 sm:left-10 hidden sm:flex items-end gap-1.5 opacity-80 z-20"
+      >
+        <MinimalPineTree size={18} />
+        <MinimalPineTree size={24} withStar />
+      </div>
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute top-2.5 right-4 sm:right-10 hidden sm:flex items-end gap-1.5 opacity-80 z-20"
+      >
+        <MinimalPineTree size={24} withStar />
+        <MinimalPineTree size={18} />
+      </div>
+
       <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-[#1478B5]/10 rounded-full blur-[120px] pointer-events-none" />
       <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-[#E53935]/5 rounded-full blur-[100px] pointer-events-none" />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Large Contact CTA Block */}
-        <div className="bg-[#0b2742] border border-white/10 rounded-3xl p-8 sm:p-12 mb-16 text-center relative overflow-hidden shadow-2xl">
+        <div className="relative mb-16">
+          <SnowCap variant="card" className="absolute -top-2.5 left-8 right-8 h-3.5 z-20 opacity-90" />
+          <div className="bg-[#0b2742] border border-white/10 rounded-3xl p-8 sm:p-12 text-center relative overflow-hidden shadow-2xl">
           <div className="absolute top-0 right-0 w-64 h-64 bg-[#E53935]/10 rounded-full blur-[80px] pointer-events-none" />
           <div className="absolute bottom-0 left-0 w-64 h-64 bg-[#1478B5]/10 rounded-full blur-[80px] pointer-events-none" />
           <div className="relative z-10 max-w-2xl mx-auto">
@@ -102,6 +121,7 @@ export default function Footer() {
                 contact@bharatrelocators.com
               </a>
             </div>
+          </div>
           </div>
         </div>
 

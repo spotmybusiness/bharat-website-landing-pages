@@ -1,6 +1,7 @@
 import React from 'react';
 import Breadcrumb, { BreadcrumbItem } from '@/components/Breadcrumb';
 import { BUSINESS } from '@/lib/business';
+import { SnowCap, MinimalPineTree } from '@/components/WinterDecorations';
 
 export interface PageHeroProps {
   label?: string;
@@ -393,7 +394,8 @@ export default function PageHero({
           <div className="lg:col-span-7 xl:col-span-7 max-w-3xl min-w-0 w-full">
             {label && (
               <div className="mb-4">
-                <span className="inline-block bg-white/10 backdrop-blur-md border border-white/20 rounded-full px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-white/90 shadow-xs">
+                <span className="relative inline-block bg-white/10 backdrop-blur-md border border-white/20 rounded-full px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-white/90 shadow-xs">
+                  <SnowCap variant="pill" className="absolute -top-2.5 left-3 right-3 h-3 opacity-95" />
                   {label}
                 </span>
               </div>
@@ -434,7 +436,9 @@ export default function PageHero({
               ) : visual ? (
                 visual
               ) : (
-                <div className="w-full max-w-[340px] xl:max-w-[390px] rounded-3xl bg-gradient-to-b from-[#0B253D] to-[#071A2B] border border-white/15 p-6 sm:p-7 shadow-[0_20px_50px_rgba(0,0,0,0.5)] relative overflow-hidden group transition-all duration-300 hover:border-[#F28A32]/40">
+                <div className="relative w-full max-w-[340px] xl:max-w-[390px]">
+                  <SnowCap variant="card" className="absolute -top-2.5 left-8 right-8 h-3.5 z-20 opacity-90" />
+                  <div className="w-full rounded-3xl bg-gradient-to-b from-[#0B253D] to-[#071A2B] border border-white/15 p-6 sm:p-7 shadow-[0_20px_50px_rgba(0,0,0,0.5)] relative overflow-hidden group transition-all duration-300 hover:border-[#F28A32]/40">
                   {/* Ambient Glows */}
                   <div className="absolute -top-12 -right-12 w-36 h-36 bg-[#F28A32]/15 rounded-full blur-2xl pointer-events-none group-hover:bg-[#F28A32]/25 transition-all duration-500" />
                   <div className="absolute -bottom-12 -left-12 w-36 h-36 bg-[#E53935]/15 rounded-full blur-2xl pointer-events-none group-hover:bg-[#E53935]/25 transition-all duration-500" />
@@ -461,11 +465,21 @@ export default function PageHero({
                       4.9★ (306+ Reviews)
                     </span>
                   </div>
+                  </div>
                 </div>
               )}
             </div>
           )}
         </div>
+      </div>
+
+      {/* Quiet minimal pine trees along inner hero left edge */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute bottom-0.5 left-6 z-10 hidden items-end gap-1 opacity-75 lg:flex"
+      >
+        <MinimalPineTree size={18} />
+        <MinimalPineTree size={24} withStar />
       </div>
 
       {/* Bottom Divider */}

@@ -454,9 +454,71 @@
     background-image: radial-gradient(circle, rgba(8, 47, 82, 0.07) 1px, transparent 1px);
     background-size: 24px 24px;
   }
+
+  /* ================================================
+     LIGHT-THEME WINTER & CHRISTMAS TOKENS
+     ================================================ */
+  :root {
+    --winter-snow-fill: rgba(255, 255, 255, 0.97);
+    --winter-snow-shade: rgba(108, 162, 214, 0.72);
+    --winter-snow-shadow: drop-shadow(0 2px 4px rgba(15, 72, 128, 0.22));
+    --winter-frost-stroke: rgba(74, 134, 194, 0.44);
+    --winter-wire-stroke: rgba(115, 148, 184, 0.5);
+    --winter-pine-fill: #245740;
+    --winter-pine-deep: #183E2D;
+  }
+
+  @keyframes winter-twinkle {
+    0%, 100% {
+      opacity: 0.48;
+      transform: scale(0.94);
+    }
+    50% {
+      opacity: 1;
+      transform: scale(1.08);
+    }
+  }
+
+  @keyframes winter-frost-breathe {
+    0%, 100% {
+      opacity: 0.22;
+    }
+    50% {
+      opacity: 0.36;
+    }
+  }
+
+  .winter-bulb {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: winter-twinkle 4.8s ease-in-out infinite;
+  }
+
+  .winter-bulb-delay-1 {
+    animation-delay: 0.8s;
+    animation-duration: 5.2s;
+  }
+
+  .winter-bulb-delay-2 {
+    animation-delay: 1.9s;
+    animation-duration: 4.5s;
+  }
+
+  .winter-bulb-delay-3 {
+    animation-delay: 3.1s;
+    animation-duration: 5.6s;
+  }
+
+  .winter-corner-flake {
+    animation: winter-frost-breathe 7s ease-in-out infinite;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .winter-bulb,
+  .winter-corner-flake {
+    animation: none !important;
+  }
   *,
   ::before,
   ::after {

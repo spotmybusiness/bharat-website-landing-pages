@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { BUSINESS, getTelUrl } from '@/lib/business';
 import { mainNavLinks, serviceNavLinks, NavItem } from '@/lib/navigation';
+import { HolidayLightsGarland } from '@/components/WinterDecorations';
 
 export default function Header() {
   const [scrolled, setScrolled] = useState(false);
@@ -361,6 +362,11 @@ export default function Header() {
 
         {/* 2px White-Orange-Red gradient border line */}
         <div className="absolute bottom-0 left-0 right-0 h-[2px] bg-gradient-to-r from-white via-[#F28A32] to-[#E53935] pointer-events-none" />
+
+        {/* Minimal Holiday Fairy Lights Hanging From Top */}
+        <div className="relative z-0">
+          <HolidayLightsGarland />
+        </div>
       </header>
 
       {/* Mobile Menu Overlay */}

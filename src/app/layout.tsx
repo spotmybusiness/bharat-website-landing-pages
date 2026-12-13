@@ -64,6 +64,7 @@ export const metadata: Metadata = {
 import GoogleAnalytics from '@/components/analytics/GoogleAnalytics';
 import FloatingContactWidget from '@/components/ui/FloatingContactWidget';
 import JsonLd from '@/components/JsonLd';
+import WinterAtmosphere from '@/components/WinterAtmosphere';
 import { getOrganizationSchema, getWebsiteSchema, buildGraphSchema } from '@/lib/schema';
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
@@ -78,6 +79,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         </a>
         <JsonLd data={buildGraphSchema([getOrganizationSchema(), getWebsiteSchema()])} />
         <GoogleAnalytics />
+        <WinterAtmosphere />
         {children}
         <FloatingContactWidget />
       </body>

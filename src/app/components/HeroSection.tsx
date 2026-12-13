@@ -2,6 +2,7 @@
 
 import React from 'react';
 import { BUSINESS } from '@/lib/business';
+import { SnowCap, MinimalPineTree } from '@/components/WinterDecorations';
 
 export default function HeroSection() {
   const handleScrollTo = (id: string) => {
@@ -498,19 +499,22 @@ export default function HeroSection() {
       {/* ----------------------------------------------------------------- */}
       <div className="relative z-20 w-full max-w-[1560px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 mt-4 sm:mt-6 lg:mt-8 mb-auto pt-2 pb-6">
         <div
-          className="anim-hero-item w-full max-w-2xl lg:max-w-[620px] xl:max-w-[660px] 2xl:max-w-[700px] bg-[#071A2B]/75 backdrop-blur-md p-5 sm:p-7 lg:p-8 rounded-3xl border border-white/15 shadow-2xl shadow-black/60"
+          className="anim-hero-item relative w-full max-w-2xl lg:max-w-[620px] xl:max-w-[660px] 2xl:max-w-[700px] bg-[#071A2B]/75 backdrop-blur-md p-5 sm:p-7 lg:p-8 rounded-3xl border border-white/15 shadow-2xl shadow-black/60"
           style={{
             animation: 'heroUnpackEmerge 0.85s cubic-bezier(0.16, 1, 0.3, 1) 5.2s both',
           }}
         >
+          <SnowCap variant="card" className="absolute -top-2.5 left-8 right-8 h-3.5 z-20 opacity-90" />
+
           {/* Live Verification Badge (Unpacked from Relocation Box after pause) */}
           <div className="text-center sm:text-left">
             <div
-              className="anim-hero-item inline-flex items-center gap-2.5 bg-white/10 backdrop-blur-md border border-white/20 rounded-full px-4 py-1.5 mb-4 shadow-sm"
+              className="anim-hero-item relative inline-flex items-center gap-2.5 bg-white/10 backdrop-blur-md border border-white/20 rounded-full px-4 py-1.5 mb-4 shadow-sm"
               style={{
                 animation: 'heroUnpackEmerge 0.85s cubic-bezier(0.16, 1, 0.3, 1) 5.4s both',
               }}
             >
+              <SnowCap variant="pill" className="absolute -top-2.5 left-4 right-4 h-3 opacity-95" />
               <span className="relative flex h-2.5 w-2.5">
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#fe5900] opacity-75" />
                 <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-[#ff3401]" />
@@ -551,22 +555,25 @@ export default function HeroSection() {
             }}
           >
             {/* Primary Quote CTA */}
-            <button
-              onClick={() => handleScrollTo('quote')}
-              className="relative inline-flex items-center justify-center gap-2 bg-[#E53935] hover:bg-[#c62828] text-white font-semibold px-4.5 py-3 sm:px-5 sm:py-3.5 rounded-2xl shadow-xl hover:shadow-2xl hover:scale-[1.02] active:scale-[0.98] transition-all duration-200 text-xs sm:text-sm whitespace-nowrap overflow-hidden group shrink-0"
-            >
-              <span className="whitespace-nowrap">Get Free Moving Quote</span>
-              <svg
-                className="w-4 h-4 group-hover:translate-x-1 transition-transform shrink-0"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth={2.5}
-                viewBox="0 0 24 24"
+            <div className="relative shrink-0">
+              <SnowCap variant="pill" className="absolute -top-2 left-4 right-4 h-2.5 z-20 opacity-95" />
+              <button
+                onClick={() => handleScrollTo('quote')}
+                className="relative w-full inline-flex items-center justify-center gap-2 bg-[#E53935] hover:bg-[#c62828] text-white font-semibold px-4.5 py-3 sm:px-5 sm:py-3.5 rounded-2xl shadow-xl hover:shadow-2xl hover:scale-[1.02] active:scale-[0.98] transition-all duration-200 text-xs sm:text-sm whitespace-nowrap overflow-hidden group shrink-0"
               >
-                <path strokeLinecap="round" strokeLinejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
-              </svg>
-              <div className="btn-shimmer absolute inset-0 pointer-events-none" />
-            </button>
+                <span className="whitespace-nowrap">Get Free Moving Quote</span>
+                <svg
+                  className="w-4 h-4 group-hover:translate-x-1 transition-transform shrink-0"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth={2.5}
+                  viewBox="0 0 24 24"
+                >
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                </svg>
+                <div className="btn-shimmer absolute inset-0 pointer-events-none" />
+              </button>
+            </div>
             {/* Dial / Phone CTA */}
             <a
               href="tel:+919123046504"
@@ -600,6 +607,15 @@ export default function HeroSection() {
             </a>
           </div>
         </div>
+      </div>
+
+      {/* Quiet minimal pine cluster framing the bottom-left hero edge (away from truck & contact bar) */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute bottom-0.5 left-5 z-10 hidden items-end gap-1.5 opacity-80 lg:flex"
+      >
+        <MinimalPineTree size={20} />
+        <MinimalPineTree size={28} withStar />
       </div>
 
       {/* Bottom Wave Divider */}

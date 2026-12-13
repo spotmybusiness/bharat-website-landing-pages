@@ -7,6 +7,7 @@ import {
   validateIndianPhone,
   validateRequiredText,
 } from '@/lib/validation';
+import { SnowCap } from '@/components/WinterDecorations';
 
 export default function QuoteSection() {
   const [fullName, setFullName] = useState('');
@@ -149,7 +150,8 @@ export default function QuoteSection() {
 
           {/* Left Column: Value Proposition & Estimation Guide */}
           <div className="lg:col-span-5 reveal">
-            <span className="inline-block glass-pill text-white text-xs font-semibold uppercase tracking-[0.08em] px-4 py-1.5 rounded-full mb-6">
+            <span className="relative inline-block glass-pill text-white text-xs font-semibold uppercase tracking-[0.08em] px-4 py-1.5 rounded-full mb-6">
+              <SnowCap variant="pill" className="absolute -top-2.5 left-3 right-3 h-3 opacity-95" />
               Move Planning &amp; Estimation
             </span>
 
@@ -237,9 +239,10 @@ export default function QuoteSection() {
 
           {/* Right Column: High-Precision Quote Form */}
           <div
-            className="lg:col-span-7 reveal"
+            className="lg:col-span-7 reveal relative"
             style={{ transitionDelay: '100ms' }}
           >
+            <SnowCap variant="card" className="absolute -top-2.5 left-8 right-8 h-3.5 z-20 opacity-95" />
             <div className="bg-white rounded-3xl shadow-2xl p-6 sm:p-8 text-foreground border border-border">
               <div className="flex items-center justify-between pb-4 mb-6 border-b border-border">
                 <div className="flex items-center gap-2.5">
